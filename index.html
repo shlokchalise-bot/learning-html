@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Create Account</title>
+<style>
+  body {
+    background: #e9edf1;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+  }
+
+  .card {
+    background: #ffffff;
+    width: 800px;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  }
+
+  h1 {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .row {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+  }
+
+  .field {
+    flex: 1;
+  }
+
+  label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="number"],
+  input[type="tel"],
+  input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+  }
+
+  .options {
+    margin-bottom: 20px;
+  }
+
+  .options label {
+    display: inline-block;
+    font-weight: normal;
+    margin-right: 20px;
+  }
+
+  .terms {
+    margin-bottom: 25px;
+  }
+
+  .terms label {
+    font-weight: normal;
+  }
+
+  button {
+    width: 100%;
+    padding: 14px;
+    background: #22a83a;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #1d8f31;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>Create Account</h1>
+
+  <form>
+    <div class="row">
+      <div class="field">
+        <label>First Name</label>
+        <input type="text" placeholder="John">
+      </div>
+      <div class="field">
+        <label>Last Name</label>
+        <input type="text" placeholder="Doe">
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label>Email</label>
+        <input type="email" placeholder="john@example.com">
+      </div>
+      <div class="field">
+        <label>Age</label>
+        <input type="number">
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="98XXXXXXXX">
+      </div>
+      <div class="field">
+        <label>Profile Picture</label>
+        <input type="file">
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label>Password</label>
+        <input type="password">
+      </div>
+      <div class="field">
+        <label>Confirm Password</label>
+        <input type="password">
+      </div>
+    </div>
+
+    <div class="options">
+      <label>Gender</label>
+      <label><input type="radio" name="gender"> Male</label>
+      <label><input type="radio" name="gender"> Female</label>
+      <label><input type="radio" name="gender"> Other</label>
+    </div>
+
+    <div class="options">
+      <label>Interests</label>
+      <label><input type="checkbox"> Sports</label>
+      <label><input type="checkbox"> Music</label>
+      <label><input type="checkbox"> Coding</label>
+    </div>
+
+    <div class="terms">
+      <label><input type="checkbox"> I agree to the Terms & Conditions</label>
+    </div>
+
+    <button type="submit">Register</button>
+  </form>
+</div>
+
+</body>
+</html>
